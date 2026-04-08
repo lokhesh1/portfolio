@@ -1,0 +1,154 @@
+{
+  "personal_info": {
+    "name": "Lokhesh I L",
+    "title": "Undergraduate AI Researcher",
+    "tagline": "Advancing applied AI through novel deep learning architectures",
+    "summary": "An undergraduate researcher specializing in applied AI. Published author with proven experience, developed novel deep learning architectures for complex neural signals and satellite imagery. Currently collaborating with a clinical expert to address a major research gap with the goal of publishing the findings in a peer-reviewed journal. Seeking internships to contribute in building production level systems.",
+    "avatar": null 
+
+  },
+  "contact": {
+    "email": "lokheshmahesh0@gmail.com",
+    "phone": "+91-9788971079",
+    "linkedin": "https://linkedin.com/in/Lokhesh-I-L/",
+    "github": "https://github.com/lokhesh1",
+    "location": "Chennai, India"
+  },
+  "education": [
+    {
+      "institution": "St. Joseph's Institute of Technology",
+      "degree": "B. Tech in Information Technology",
+      "cgpa": "8.57",
+      "location": "Chennai, India",
+      "start": "Sep 2023",
+      "end": "May 2027",
+      "current": true
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "title": "EEG-Based Dream Imagery Decoding",
+      "subtitle": "Proof of Concept (ongoing)",
+      "description": "Engineering a contrastive learning pipeline to investigate the feasibility of decoding dream imagery from EEG signals. Extracted high-dimensional feature embeddings using a foundational model (LUNA-base) for EEG data and ResNet50 for corresponding dream representation in image space.",
+      "highlights": [
+        "Contrastive learning pipeline for dream imagery decoding",
+        "LUNA-base foundational model for EEG feature extraction",
+        "ResNet50 for dream image representation",
+        "Final train loss: 0.215412 (Initial: 2.098779)"
+      ],
+      "tags": ["EEG", "Contrastive Learning", "LUNA", "ResNet50", "PyTorch", "BCI"],
+      "github": "https://github.com/lokhesh1",
+      "status": "ongoing",
+      "featured": true
+    },
+    {
+      "title": "Dataset-Agnostic Architecture for EEG Paradigms",
+      "subtitle": "Published Research",
+      "description": "Developed a novel deep learning architecture (AWS-AN) that can be used to train all paradigms in Brain-Computer Interface (BCI). No preprocessing of EEG is required before passing the signal to the model for decoding the state.",
+      "highlights": [
+        "Novel AWS-AN architecture for all BCI paradigms",
+        "Zero preprocessing required on raw EEG signals",
+        "BCI-IV2a: 88%, PME4: 84%, DEAP: 90.31%",
+        "Building Brain Invaders (P300): 98.09%, EEG-Alcohol: 97.87%",
+        "Mumtaz2016: 98.85%, MindBigData: 78.14%"
+      ],
+      "tags": ["EEG", "BCI", "Deep Learning", "STFT", "Attention", "PyTorch"],
+      "github": "https://github.com/lokhesh1",
+      "status": "published",
+      "featured": true
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming",
+      "icon": "code",
+      "items": ["Python", "Java", "SQL"]
+    },
+    {
+      "category": "ML & MLOps",
+      "icon": "brain",
+      "items": ["PyTorch", "TensorFlow", "Scikit-learn", "ZenML"]
+    },
+    {
+      "category": "Data & Analytics",
+      "icon": "chart",
+      "items": ["Pandas", "NumPy", "Power BI", "Excel", "Spark", "Hadoop"]
+    },
+    {
+      "category": "Databases",
+      "icon": "database",
+      "items": ["PostgreSQL", "MySQL", "SQLite", "MongoDB", "Neo4j"]
+    },
+    {
+      "category": "Developer Tools",
+      "icon": "tools",
+      "items": ["Git", "Docker"]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Google Cloud Big Data and Machine Learning Fundamentals",
+      "issuer": "Coursera × Google",
+      "year": 2024,
+      "type": "certification"
+    },
+    {
+      "title": "Spark, Hadoop, and Snowflake for Data Engineering",
+      "issuer": "Coursera × Duke University",
+      "year": 2024,
+      "type": "certification"
+    },
+    {
+      "title": "Oracle Cloud Infrastructure (OCI) – AI Foundations Associate",
+      "issuer": "Oracle",
+      "year": 2024,
+      "type": "certification"
+    },
+    {
+      "title": "What is Data Science",
+      "issuer": "Coursera × IBM",
+      "year": 2023,
+      "type": "certification"
+    }
+  ],
+  "publications": [
+    {
+      "id": "pub-001",
+      "title": "A Dataset Agnostic Architecture for EEG Classification: An Adaptive Windowed STFT based Attention Network (AWS-AN)",
+      "authors": ["L. I L", "T. Tekale", "B. H. Nandan", "S. V. George", "S. Patil"],
+      "venue": "2026 14th International Conference on Brain-Computer Interface (BCI)",
+      "year": 2026,
+      "abstract": "We propose AWS-AN, a dataset-agnostic deep learning architecture for EEG classification across all BCI paradigms. The model uses an adaptive windowed Short-Time Fourier Transform combined with an attention mechanism, eliminating the need for any preprocessing of raw EEG signals. Benchmarked on 7 diverse datasets, the architecture achieves state-of-the-art results including 98.85% on Mumtaz2016 and 98.09% on Building Brain Invaders.",
+      "keywords": ["EEG", "BCI", "STFT", "Attention Network", "Deep Learning", "Dataset-Agnostic"],
+      "link": "https://doi.org/10.1109/BCI69045.2026.11435101",
+      "doi": "10.1109/BCI69045.2026.11435101",
+      "selected": true
+    },
+    {
+      "id": "pub-002",
+      "title": "Mahalanobis Distance Based Neural Network for Change Detection",
+      "authors": ["L. IL", "S. V. George", "A. Ramalingam"],
+      "venue": "2025 IEEE 4th International Conference for Advancement in Technology (ICONAT)",
+      "year": 2025,
+      "abstract": "This paper presents a Mahalanobis distance-based neural network approach for change detection in satellite imagery. The method leverages statistical distance metrics within a deep learning framework to identify meaningful changes in multi-temporal remote sensing data, achieving robust performance on benchmark datasets.",
+      "keywords": ["Change Detection", "Mahalanobis Distance", "Neural Network", "Satellite Imagery", "Remote Sensing"],
+      "link": "https://doi.org/10.1109/ICONAT66879.2025.11362627",
+      "doi": "10.1109/ICONAT66879.2025.11362627",
+      "selected": true
+    }
+  ],
+  "patents": [
+    {
+      "id": "pat-001",
+      "title": "Vision and Language AI Modeling for Disaster Management Application",
+      "inventors": ["Lokhesh I L"],
+      "status": "published",
+      "patent_number": "202541076250",
+      "year": 2025,
+      "description": "A patent covering an AI system that integrates vision and language models for disaster management applications. The system leverages multimodal AI to analyze visual data (satellite/drone imagery) alongside natural language inputs to assist in disaster detection, assessment, and response coordination.",
+      "link": null,
+      "selected": true
+    }
+  ]
+}
